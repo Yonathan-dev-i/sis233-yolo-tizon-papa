@@ -1,0 +1,4 @@
+Comparación,Diferencia de medias,p ajustado,IC 95 %,Decisión
+YOLO26 − YOLO11,"0,0015","0,731","[-0,0044; 0,0074]",No significativa
+YOLOv8 − YOLO11,"0,0037","0,209","[-0,0022; 0,0096]",No significativa
+YOLOv8 − YOLO26,"0,0022","0,515","[-0,0036; 0,0081]",No significativa

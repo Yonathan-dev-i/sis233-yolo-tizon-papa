@@ -1,0 +1,9 @@
+Conjunto,Clase,Imágenes,Casi duplicadas en entrenamiento,%,Muy parecidas (≤ 2 bits),Distancia mediana
+Validación,Sana,23,0,"0,0",0,10
+Validación,Tizón tardío,150,0,"0,0",0,11
+Validación,Tizón temprano,150,1,"0,7",0,12
+Validación,Total,323,1,"0,3",0,11
+Prueba,Sana,23,0,"0,0",0,11
+Prueba,Tizón tardío,150,0,"0,0",0,11
+Prueba,Tizón temprano,150,0,"0,0",0,12
+Prueba,Total,323,0,"0,0",0,12

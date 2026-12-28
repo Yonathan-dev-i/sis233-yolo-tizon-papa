@@ -1,0 +1,12 @@
+ultralytics==8.4.264
+torch==2.11.0
+torchvision
+scikit-learn
+statsmodels==0.15.0
+pandas
+opencv-python
+matplotlib
+scipy
+pillow
+nbclient
+ipykernel

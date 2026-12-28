@@ -1,0 +1,4 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+YOLO11,YOLO26,0.519,0.6237,-1.1329,2.1708,False
+YOLO11,YOLOv8,-2.2535,0.0136,-3.9053,-0.6016,True
+YOLO26,YOLOv8,-2.7724,0.0051,-4.4242,-1.1206,True

@@ -1,0 +1,6 @@
+__pycache__/
+# Imágenes de terceros con licencia desconocida: no se publican (ver README)
+datos/crudos/imagenes/
+.venv/
+*.pyc
+*.zip

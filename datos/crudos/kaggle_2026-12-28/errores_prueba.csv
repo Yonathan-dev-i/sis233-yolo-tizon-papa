@@ -1,0 +1,9 @@
+arquitectura,semilla,indice,archivo,real,predicha,confianza,prob_clase_real,casi_dup_train
+YOLO11,1,5,0e6b9e09-2bcd-41e0-b001-b80a33a8a78b___RS_Early.B 8694.JPG,tizon_temprano,tizon_tardio,0.6722263693809509,0.32729068398475647,False
+YOLO11,1,122,dcc46f93-d842-496d-980b-4b29a00551d5___RS_Early.B 8424.JPG,tizon_temprano,tizon_tardio,0.5046701431274414,0.4945722818374634,False
+YOLO11,2,5,0e6b9e09-2bcd-41e0-b001-b80a33a8a78b___RS_Early.B 8694.JPG,tizon_temprano,tizon_tardio,0.7072684168815613,0.2913229763507843,False
+YOLO11,2,122,dcc46f93-d842-496d-980b-4b29a00551d5___RS_Early.B 8424.JPG,tizon_temprano,tizon_tardio,0.8847386837005615,0.11066354811191559,False
+YOLO11,2,129,e6aec621-1699-433a-8cf5-7310ec895810___RS_Early.B 8764.JPG,tizon_temprano,tizon_tardio,0.6520041227340698,0.3479200303554535,False
+YOLO26,1,5,0e6b9e09-2bcd-41e0-b001-b80a33a8a78b___RS_Early.B 8694.JPG,tizon_temprano,tizon_tardio,0.9078375697135925,0.080301932990551,False
+YOLO26,2,202,5a2996c9-ed8f-4c8d-bab3-b68a833b7811___RS_LB 4786.JPG,tizon_tardio,tizon_temprano,0.7223218083381653,0.2773282825946808,False
+YOLO26,2,252,b5442887-db0b-4b94-a6f1-18505731a599___RS_LB 4969.JPG,tizon_tardio,tizon_temprano,0.5158795118331909,0.45907455682754517,False

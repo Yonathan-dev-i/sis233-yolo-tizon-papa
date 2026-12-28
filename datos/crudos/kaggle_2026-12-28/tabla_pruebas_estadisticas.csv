@@ -1,0 +1,7 @@
+Variable,F,p ANOVA,η²,ω²,p Shapiro (residuos),p Levene,H Kruskal-Wallis,p Kruskal-Wallis,Conclusión
+F1 macro,"1,90","0,229","0,388","0,167","0,418","0,100","3,15","0,207",Sin diferencias significativas (ANOVA)
+Exactitud,"1,90","0,229","0,388","0,167","0,418","0,100","3,15","0,207",Sin diferencias significativas (ANOVA)
+Latencia GPU (ms),"762,36","< 0,001","0,996","0,994","0,564","0,075","6,49","0,039",Diferencias significativas (ANOVA)
+Latencia CPU (ms),"14,99","0,005","0,833","0,757","0,151","0,030","5,60","0,061",Sin diferencias significativas (Kruskal-Wallis)
+Primera época con exactitud máx.,"13,77","0,006","0,821","0,739","0,992","0,095","6,94","0,031",Diferencias significativas (ANOVA)
+Tiempo de entrenamiento (min),"11,37","0,009","0,791","0,697","0,232","0,090","5,60","0,061",Diferencias significativas (ANOVA)

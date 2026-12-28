@@ -1,0 +1,4 @@
+Arquitectura,Exactitud (prueba completa),Exactitud (sin casi duplicados),F1 macro (prueba completa),F1 macro (sin casi duplicados),Errores por modelo,ECE
+YOLOv8,"1,000 ± 0,000","1,000 ± 0,000","1,000 ± 0,000","1,000 ± 0,000","0,0 ± 0,0","0,0028 ± 0,0015"
+YOLO11,"0,995 ± 0,005","0,995 ± 0,005","0,996 ± 0,003","0,996 ± 0,003","1,7 ± 1,5","0,0044 ± 0,0030"
+YOLO26,"0,997 ± 0,003","0,997 ± 0,003","0,998 ± 0,002","0,998 ± 0,002","1,0 ± 1,0","0,0033 ± 0,0017"

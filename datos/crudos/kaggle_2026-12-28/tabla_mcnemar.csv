@@ -1,0 +1,10 @@
+Comparación,Semilla,Solo acierta el primero,Solo acierta el segundo,Acuerdo,p (McNemar exacta),Decisión
+YOLOv8 vs YOLO11,0,0,0,"1,000","1,000",No significativa
+YOLOv8 vs YOLO11,1,2,0,"0,994","0,500",No significativa
+YOLOv8 vs YOLO11,2,3,0,"0,991","0,250",No significativa
+YOLOv8 vs YOLO26,0,0,0,"1,000","1,000",No significativa
+YOLOv8 vs YOLO26,1,1,0,"0,997","1,000",No significativa
+YOLOv8 vs YOLO26,2,2,0,"0,994","0,500",No significativa
+YOLO11 vs YOLO26,0,0,0,"1,000","1,000",No significativa
+YOLO11 vs YOLO26,1,0,1,"0,997","1,000",No significativa
+YOLO11 vs YOLO26,2,2,3,"0,985","1,000",No significativa
