@@ -15,9 +15,3 @@
 
 La indexación se tomó del sitio de la propia revista; no se contrastó en Scopus ni en Web of Science.
 
-## Lo que habría que ajustar antes de enviar
-
-- El resumen admite hasta 250 palabras y entre 5 y 7 palabras clave. El de este bloque cumple ambas condiciones.
-- El manuscrito tiene un máximo de 30 páginas y cada autor necesita ORCID.
-- La revista solicita una contribución de 250 USD por artículo aceptado, con posibles exoneraciones.
-- La licencia desconocida de la copia de PlantVillage en Kaggle debe aclararse antes de publicar imágenes.
