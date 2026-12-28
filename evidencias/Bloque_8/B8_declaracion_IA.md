@@ -4,13 +4,13 @@ El formato oficial del Anexo 01 no estaba entre los materiales disponibles. **PE
 
 | Campo | Contenido |
 |---|---|
-| **Autor** | Yonathan Muriel Mayta. Código: [COMPLETAR] |
-| **Herramienta** | Claude Opus 5.6 (Anthropic), mediante Claude Code |
-| **Fecha** | 28-12-2026 |
+| **Autor** | Yonathan Muriel Mayta. Código: 220301 |
+| **Herramienta** | Claude (Anthropic)|
+| **Fecha** | 27-12-2026 |
 
 ## Qué hizo la IA en esta entrega
 
-El uso fue **sustancial**: la IA elaboró los archivos de esta carpeta a pedido del estudiante, a partir del enunciado, el borrador de tesis, los artículos y los resultados que este entregó.
+El uso fue **sustancial** la Ia me ordeno algunos conceptos
 
 | Bloque | Tarea realizada por la IA |
 |---|---|
