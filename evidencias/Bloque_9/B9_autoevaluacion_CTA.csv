@@ -1,6 +1,6 @@
 ﻿eslabon,nombre_provisional,estado,evidencia,que_falta
 E1,"Pregunta, hipótesis y objetivos",Íntegro,evidencias/Bloque_4/B4_diseno_experimental.md:3; evidencias/Bloque_7/B7_matriz_objetivo_hallazgo.csv:2,Nada pendiente
-E2,Antecedentes y vacío,Parcial,evidencias/Bloque_1/B1_matriz_antecedentes.csv:2; evidencias/Bloque_1/B1_verificacion.png; evidencias/Bloque_1/B1_bitacora_busqueda.md:5,Bitácora original de las semanas 3 y 4
+E2,Antecedentes y vacío,Parcial,evidencias/Bloque_1/B1_matriz_antecedentes.csv:2; evidencias/Bloque_1/B1_verificacion.png; evidencias/Bloque_1/B1_bitacora_busqueda.md:38,Ecuaciones y número de resultados de la búsqueda original (semanas 3 y 4)
 E3,"Diseño, instrumento y protocolo",Parcial,evidencias/Bloque_4/B4_diseno_experimental.md:27; evidencias/Bloque_2/B2_validez_confiabilidad.md:35,Revisión de etiquetas por un especialista y orden alternado al medir la latencia
 E4,Dato crudo,Parcial,evidencias/Bloque_3/B3_hashes_crudos.txt; evidencias/Bloque_5/B5_bitacora.csv:3; commit 868694c; evidencias/Bloque_2/B2_ficha_FAIR.md:9,Licencia de las imágenes y nuevo entrenamiento de YOLO26 semilla 2
 E5,Procesamiento,Parcial,evidencias/Bloque_5/B5_preparar_analizar.py:66; evidencias/Bloque_5/B5_bitacora.csv:7,La regla de exclusión se definió después de ver los resultados; no se puede corregir en esta ejecución

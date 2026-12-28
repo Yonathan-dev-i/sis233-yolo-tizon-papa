@@ -68,7 +68,8 @@ python -I manifest.py evidencias --verificar
 
 - Repetir el entrenamiento de YOLO26 con la semilla 2, que quedó incompleto.
 - Aclarar la licencia de las imágenes: Kaggle la muestra como desconocida.
-- Completar la bitácora de búsqueda original y los campos marcados con `[COMPLETAR]`.
+- Las ecuaciones de la búsqueda original (semanas 3 y 4) no se recuperaron; la bitácora incluye una búsqueda nueva y repetible.
+- Completar los campos marcados con `[COMPLETAR]`.
 
 ## Licencia
 

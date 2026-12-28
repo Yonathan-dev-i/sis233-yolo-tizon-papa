@@ -14,7 +14,7 @@ El uso fue **sustancial**: la IA elaboró los archivos de esta carpeta a pedido 
 
 | Bloque | Tarea realizada por la IA |
 |---|---|
-| 1 | Reorganizó la matriz original del estudiante, agregó una fuente nueva, hizo la búsqueda de actualización, comprobó los DOI, tomó las capturas y redactó el párrafo |
+| 1 | Reorganizó la matriz original del estudiante, agregó una fuente nueva, recuperó de los PDF las fechas y sitios de descarga, ejecutó la búsqueda en siete bases más Crossref, comprobó los DOI, tomó las capturas y redactó el párrafo |
 | 2 y 3 | Redactó el diccionario, las fichas y el plan; calculó los hashes |
 | 4 | Clonó y ejecutó el repositorio en un entorno limpio y redactó el diseño |
 | 5 y 6 | Escribió y ejecutó los scripts de análisis y figuras; redactó la interpretación |
@@ -24,7 +24,7 @@ El uso fue **sustancial**: la IA elaboró los archivos de esta carpeta a pedido 
 ## Qué no hizo la IA
 
 - No generó ni modificó datos crudos: las imágenes son de PlantVillage y los resultados salieron de las ejecuciones del estudiante en Kaggle.
-- No inventó la bitácora de las semanas 3 y 4, que figura como pendiente.
+- No reconstruyó las ecuaciones de búsqueda de las semanas 3 y 4, que figuran como pendientes.
 
 ## Cómo se comprobó el trabajo de la IA
 
