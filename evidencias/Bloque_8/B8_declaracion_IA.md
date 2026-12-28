@@ -18,8 +18,8 @@ El uso fue **sustancial**: la IA elaboró los archivos de esta carpeta a pedido 
 | 2 y 3 | Redactó el diccionario, las fichas y el plan; calculó los hashes |
 | 4 | Clonó y ejecutó el repositorio en un entorno limpio y redactó el diseño |
 | 5 y 6 | Escribió y ejecutó los scripts de análisis y figuras; redactó la interpretación |
-| 7 y 8 | Redactó la discusión, las conclusiones, el resumen, el abstract y los métodos; propuso la revista |
-| 9 | Redactó la autoevaluación, el README y la guía de sustentación |
+| 7 y 8 | Redactó la discusión, las conclusiones, el resumen, el abstract y los métodos; el resumen y los métodos parten del borrador de tesis. Reescribió textos cuando el estudiante lo pidió. Propuso la revista |
+| 9 | Redactó la autoevaluación, el README y la guía de sustentación; creó el repositorio de GitHub y subió los archivos a pedido del estudiante |
 
 ## Qué no hizo la IA
 
