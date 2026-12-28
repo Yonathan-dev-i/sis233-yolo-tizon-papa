@@ -1,0 +1,75 @@
+﻿tabla,variable,descripcion,tipo,unidad,valores_permitidos,codigo_de_faltante
+imagenes.csv,archivo,Nombre del archivo de imagen; identifica la fila,texto,sin unidad,único; termina en .JPG,No admite faltantes
+imagenes.csv,conjunto,Parte de la partición 70/15/15 (semilla 42),categórica,sin unidad,train | val | test,No admite faltantes
+imagenes.csv,clase,Estado de la hoja según la etiqueta de PlantVillage,categórica,sin unidad,sana | tizon_tardio | tizon_temprano,No admite faltantes
+imagenes.csv,md5,Huella MD5 del archivo local,texto,sin unidad,32 caracteres hexadecimales,No admite faltantes
+imagenes.csv,ancho,Ancho de la imagen,entero,píxeles,256,vacío si no se pudo abrir
+imagenes.csv,alto,Alto de la imagen,entero,píxeles,256,vacío si no se pudo abrir
+imagenes.csv,marca_ilegible,La imagen no se pudo abrir,lógica,sin unidad,True | False,No admite faltantes
+imagenes.csv,marca_md5_distinto,El MD5 local difiere del registrado en Kaggle,lógica,sin unidad,True | False,No admite faltantes
+imagenes.csv,marca_duplicada,Otro archivo tiene el mismo MD5,lógica,sin unidad,True | False,No admite faltantes
+imagenes.csv,marca_tamano_distinto,La imagen no mide 256 x 256,lógica,sin unidad,True | False,No admite faltantes
+imagenes.csv,hamming_min_train,Distancia mínima entre su huella dHash y las de entrenamiento,entero,bits,0 a 64,vacío = no aplica (imágenes de entrenamiento)
+imagenes.csv,marca_casi_duplicada,Distancia de 4 bits o menos,lógica,sin unidad,True | False,No admite faltantes
+B5_datos_procesados.csv,archivo,Imagen de prueba; enlaza con imagenes.csv,texto,sin unidad,una de las 323 imágenes de prueba,No admite faltantes
+B5_datos_procesados.csv,clase_real,Etiqueta de PlantVillage,categórica,sin unidad,sana | tizon_tardio | tizon_temprano,No admite faltantes
+B5_datos_procesados.csv,arquitectura,"Variable independiente: versión de YOLO, talla nano, clasificación",categórica,sin unidad,YOLOv8 | YOLO11 | YOLO26,No admite faltantes
+B5_datos_procesados.csv,semilla,Semilla del entrenamiento,entero,sin unidad,0 | 1 | 2,No admite faltantes
+B5_datos_procesados.csv,clase_predicha,Clase con mayor probabilidad,categórica,sin unidad,sana | tizon_tardio | tizon_temprano,No admite faltantes
+B5_datos_procesados.csv,acierto,La clase predicha coincide con la real,entero,sin unidad,0 | 1,No admite faltantes
+B5_datos_procesados.csv,marca_casi_duplicada,Ver imagenes.csv,lógica,sin unidad,True | False,No admite faltantes
+B5_datos_procesados.csv,marca_modelo_incompleto,El modelo no completó el entrenamiento previsto,lógica,sin unidad,True | False,No admite faltantes
+metricas_modelo.csv,arquitectura,Versión de YOLO,categórica,sin unidad,YOLOv8 | YOLO11 | YOLO26,No admite faltantes
+metricas_modelo.csv,semilla,Semilla del entrenamiento,entero,sin unidad,0 | 1 | 2,No admite faltantes
+metricas_modelo.csv,exactitud,Aciertos entre total de imágenes de prueba,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,exactitud_balanceada,Promedio del recall de las tres clases,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,F1_macro,Promedio simple del F1 de las tres clases,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,errores,Imágenes de prueba mal clasificadas,entero,imágenes,0 a 323,No admite faltantes
+metricas_modelo.csv,confianza_media,Probabilidad media de la clase predicha,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,exactitud_sin_casi_dup,Exactitud sin imágenes casi duplicadas,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,F1_macro_sin_casi_dup,F1 macro sin imágenes casi duplicadas,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,P_sana,Precisión de la clase sana,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,R_sana,Recall de la clase sana,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,F1_sana,F1 de la clase sana,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,P_tizon_tardio,Precisión de la clase tizon_tardio,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,R_tizon_tardio,Recall de la clase tizon_tardio,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,F1_tizon_tardio,F1 de la clase tizon_tardio,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,P_tizon_temprano,Precisión de la clase tizon_temprano,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,R_tizon_temprano,Recall de la clase tizon_temprano,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,F1_tizon_temprano,F1 de la clase tizon_temprano,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,ECE,"Error de calibración esperado, 10 intervalos",decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,latencia_ms,"Mediana del tiempo por imagen en GPU, 100 imágenes",decimal,ms por imagen,mayor que 0,No admite faltantes
+metricas_modelo.csv,latencia_p95_ms,Percentil 95 del tiempo por imagen en GPU,decimal,ms por imagen,mayor que 0,No admite faltantes
+metricas_modelo.csv,fps,1000 / latencia_ms,decimal,imágenes por segundo,mayor que 0,No admite faltantes
+metricas_modelo.csv,latencia_cpu_ms,"Mediana del tiempo por imagen en CPU, 50 imágenes",decimal,ms por imagen,mayor que 0,No admite faltantes
+metricas_modelo.csv,latencia_cpu_p95_ms,Percentil 95 del tiempo por imagen en CPU,decimal,ms por imagen,mayor que 0,No admite faltantes
+metricas_modelo.csv,fps_cpu,1000 / latencia_cpu_ms,decimal,imágenes por segundo,mayor que 0,No admite faltantes
+metricas_modelo.csv,imagenes_s_lote32,Rendimiento en GPU con lotes de 32,decimal,imágenes por segundo,mayor que 0,No admite faltantes
+metricas_modelo.csv,GFLOPs,Operaciones por imagen a 224 px,decimal,miles de millones de operaciones,mayor que 0,NaN si no se pudo calcular
+metricas_modelo.csv,parametros_M,Número de parámetros,decimal,millones,mayor que 0,No admite faltantes
+metricas_modelo.csv,tamano_MB,Tamaño del archivo best.pt (en MiB pese al nombre),decimal,MiB,mayor que 0; unos 3 si finalizó,No admite faltantes
+metricas_modelo.csv,tamano_MB_decimal,Tamaño del archivo best.pt,decimal,MB,mayor que 0,No admite faltantes
+metricas_modelo.csv,epocas_ejecutadas,Épocas que corrió el entrenamiento,entero,épocas,1 a 30,No admite faltantes
+metricas_modelo.csv,mejor_epoca,Primera época con exactitud de validación máxima,entero,épocas,1 a 30,No admite faltantes
+metricas_modelo.csv,epoca_best_pt,Época de los pesos evaluados,entero,épocas,1 a 30,No admite faltantes
+metricas_modelo.csv,exactitud_val_max,Exactitud de validación máxima,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,epocas_con_exactitud_max,Épocas que igualan ese máximo,entero,épocas,1 a 30,No admite faltantes
+metricas_modelo.csv,epoca_convergencia,"Primera época con exactitud de validación de 0,99 o más",entero,épocas,1 a 30,NaN si nunca la alcanzó
+metricas_modelo.csv,exactitud_val_epoca1,Exactitud de validación en la época 1,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,perdida_train_inicial,Pérdida de entrenamiento en la época 1,decimal,entropía cruzada,0 o más,No admite faltantes
+metricas_modelo.csv,perdida_train_best,Pérdida de entrenamiento en la época de best.pt,decimal,entropía cruzada,0 o más,No admite faltantes
+metricas_modelo.csv,perdida_val_best,Pérdida de validación en la época de best.pt,decimal,entropía cruzada,0 o más,No admite faltantes
+metricas_modelo.csv,perdida_val_min,Pérdida de validación mínima,decimal,entropía cruzada,0 o más,No admite faltantes
+metricas_modelo.csv,epoca_perdida_val_min,Época de la pérdida de validación mínima,entero,épocas,1 a 30,No admite faltantes
+metricas_modelo.csv,brecha_val_train,perdida_val_best menos perdida_train_best,decimal,entropía cruzada,cualquier valor,No admite faltantes
+metricas_modelo.csv,caidas_exactitud,"Épocas en que la exactitud de validación baja más de 0,01",entero,épocas,0 a 29,No admite faltantes
+metricas_modelo.csv,mayor_caida,Mayor baja entre épocas seguidas,decimal,proporción,0 a 1,No admite faltantes
+metricas_modelo.csv,de_exactitud_ultimas5,Desviación estándar de la exactitud en las últimas 5 épocas,decimal,proporción,0 o más,No admite faltantes
+metricas_modelo.csv,lr_max,Tasa de aprendizaje máxima,decimal,sin unidad,mayor que 0,NaN si no se registró
+metricas_modelo.csv,lr_final,Tasa de aprendizaje final,decimal,sin unidad,mayor que 0,NaN si no se registró
+metricas_modelo.csv,minutos_entrenamiento,Duración del entrenamiento,decimal,minutos,mayor que 0,No admite faltantes
+metricas_modelo.csv,segundos_por_epoca,Duración media de una época,decimal,segundos,mayor que 0,No admite faltantes
+metricas_modelo.csv,epocas_esperadas,"mín(30, mejor_epoca + 10) según el protocolo",entero,épocas,11 a 30,No admite faltantes
+metricas_modelo.csv,marca_epocas_incompletas,epocas_ejecutadas menor que epocas_esperadas,lógica,sin unidad,True | False,No admite faltantes
+metricas_modelo.csv,marca_archivo_sin_finalizar,tamano_MB mayor que 5,lógica,sin unidad,True | False,No admite faltantes
+metricas_modelo.csv,marca_modelo_incompleto,Cumple cualquiera de las dos marcas anteriores,lógica,sin unidad,True | False,No admite faltantes

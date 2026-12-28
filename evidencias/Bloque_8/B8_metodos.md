@@ -1,0 +1,7 @@
+# B8. Métodos (versión de manuscrito)
+
+Se realizó un experimento computacional con un factor, la arquitectura, y tres niveles: YOLOv8, YOLO11 y YOLO26, en su talla nano para clasificación. Se emplearon las 2152 imágenes de hojas de papa de PlantVillage (256 × 256 píxeles): 1000 con tizón temprano, 1000 con tizón tardío y 152 sanas. Se dividieron de forma estratificada en entrenamiento (1506), validación (323) y prueba (323) con la semilla 42. La ausencia de copias se comprobó con MD5 y huellas dHash.
+
+Cada arquitectura partió de pesos de ImageNet y se entrenó con las semillas 0, 1 y 2, a 224 píxeles, lotes de 64, un máximo de 30 épocas y paciencia de 10. Se usó Ultralytics 8.4.264 con PyTorch 2.11.0 en una GPU Tesla T4 de Kaggle. Se evaluó el modelo con mejor resultado en validación. La latencia por modelo fue la mediana de 100 imágenes en GPU y 50 en CPU, procesadas de una en una.
+
+La medida principal fue el F1 macro. Las arquitecturas se compararon con ANOVA y Tukey, y la decisión se apoyó en una prueba de permutación exacta (α = 0,05), adecuada para muestras pequeñas. Se informaron omega cuadrado, intervalos de confianza del 95 % (*bootstrap* de 2000 remuestreos para el F1 y t de Student para la latencia) e intervalos exactos de Clopper-Pearson para el recall. Un entrenamiento que no completó las épocas previstas se excluyó del análisis principal y se incluyó en el de sensibilidad. El análisis se ejecuta con Python 3.12 y el comando `python reproducir.py`; los datos, el código y las versiones están en el repositorio.

@@ -1,0 +1,9 @@
+paso,regla,filas_antes,filas_despues,filas_marcadas,decision,justificacion
+1,Archivo ilegible,2152,2152,0,marcar,Una imagen que no abre no puede clasificarse.
+2,MD5 local distinto del registrado en Kaggle,2152,2152,0,marcar,Comprueba que las imágenes del repositorio son las que usó el experimento.
+3,MD5 repetido,2152,2152,0,marcar,Una imagen repetida contaría dos veces.
+4,Tamaño distinto de 256 x 256 px,2152,2152,0,marcar,El conjunto original declara un tamaño único.
+5,dHash a 4 bits o menos de una imagen de entrenamiento (validación y prueba),2152,2152,1,marcar,Una casi gemela en entrenamiento sería fuga de datos. En prueba: 0.
+6,"Entrenamiento incompleto: épocas ejecutadas < mín(30, primera época óptima + 10) o archivo > 5 MiB",9,9,1,"marcar; fuera del análisis principal, dentro del de sensibilidad","La regla usa solo el protocolo (épocas y tamaño), no las métricas de prueba. Se definió con los resultados ya disponibles, no antes; por eso se informa también el análisis con los nueve modelos. Afecta a: YOLO26 semilla 2 (13 de 19 épocas; 14.9 MiB)."
+7,Paso a formato tidy: una fila por imagen de prueba y modelo,323,2907,0,transformar,323 imágenes x 9 modelos. El F1 macro recalculado coincide con el exportado (diferencia máxima 1.1e-16).
+8,Análisis principal: solo modelos con entrenamiento completo,9,8,1,filtrar en memoria (el archivo procesado conserva las nueve corridas),Aplica la marca del paso de entrenamiento incompleto.

@@ -1,0 +1,45 @@
+objetivo,medida,contraste,estimacion,ic95_inf,ic95_sup,metodo_ic,tamano_efecto,valor_efecto,prueba,valor_p,nota
+OE1,F1 macro,"YOLOv8 (media, n=3 semillas)",1.0,1.0,1.0,"bootstrap de imágenes, B=2000",desviación estándar,0.0,,,
+OE1,F1 macro,"YOLO11 (media, n=3 semillas)",0.996296,0.991109,1.0,"bootstrap de imágenes, B=2000",desviación estándar,0.003395,,,
+OE1,F1 macro,"YOLO26 (media, n=2 semillas)",0.998889,0.996579,1.0,"bootstrap de imágenes, B=2000",desviación estándar,0.001571,,,
+OE1,F1 macro,Tres arquitecturas,,,,,omega2 (eta2=0.456),0.215188,ANOVA F(2; 5)=2.10,0.218132,Shapiro p=0.499; Levene p=0.068; Kruskal-Wallis p=0.228
+OE1,F1 macro,Tres arquitecturas,,,,,,,Permutación exacta (560 asignaciones),0.178571,No supone normalidad ni varianzas iguales
+OE1,F1 macro,YOLOv8 - YOLO11,0.003704,-0.002298,0.009706,Tukey HSD entre semillas,d (diferencia / DE residual),1.639554,Tukey HSD,0.205294,
+OE1,F1 macro,YOLOv8 - YOLO11,0.003704,0.0,0.008891,"bootstrap pareado de imágenes, B=2000",,,,,Condicionado a los modelos ya entrenados
+OE1,F1 macro,YOLOv8 - YOLO26,0.001111,-0.005599,0.007822,Tukey HSD entre semillas,d (diferencia / DE residual),0.491833,Tukey HSD,0.856411,
+OE1,F1 macro,YOLOv8 - YOLO26,0.001111,0.0,0.003421,"bootstrap pareado de imágenes, B=2000",,,,,Condicionado a los modelos ya entrenados
+OE1,F1 macro,YOLO26 - YOLO11,0.002593,-0.004118,0.009303,Tukey HSD entre semillas,d (diferencia / DE residual),1.147721,Tukey HSD,0.474508,
+OE1,F1 macro,YOLO26 - YOLO11,0.002593,0.0,0.006318,"bootstrap pareado de imágenes, B=2000",,,,,Condicionado a los modelos ya entrenados
+OE2,Latencia GPU (ms/imagen),"YOLOv8 (media, n=3 semillas)",6.784869,6.705569,6.864168,t de Student entre semillas,desviación estándar,0.031922,,,
+OE2,Latencia GPU (ms/imagen),"YOLO11 (media, n=3 semillas)",8.438918,8.212488,8.665348,t de Student entre semillas,desviación estándar,0.09115,,,
+OE2,Latencia GPU (ms/imagen),"YOLO26 (media, n=2 semillas)",8.305836,8.227604,8.384069,t de Student entre semillas,desviación estándar,0.008707,,,
+OE2,Latencia GPU (ms/imagen),Tres arquitecturas,,,,,omega2 (eta2=0.996),0.993819,ANOVA F(2; 5)=644.15,1e-06,Shapiro p=0.558; Levene p=0.075; Kruskal-Wallis p=0.044
+OE2,Latencia GPU (ms/imagen),Tres arquitecturas,,,,,,,Permutación exacta (560 asignaciones),0.007143,No supone normalidad ni varianzas iguales
+OE2,Latencia GPU (ms/imagen),YOLOv8 - YOLO11,-1.654049,-1.816661,-1.491437,Tukey HSD entre semillas,d (diferencia / DE residual),-27.02444,Tukey HSD,1e-06,
+OE2,Latencia GPU (ms/imagen),YOLOv8 - YOLO26,-1.520968,-1.702773,-1.339162,Tukey HSD entre semillas,d (diferencia / DE residual),-24.85011,Tukey HSD,3e-06,
+OE2,Latencia GPU (ms/imagen),YOLO26 - YOLO11,-0.133081,-0.314887,0.048724,Tukey HSD entre semillas,d (diferencia / DE residual),-2.17433,Tukey HSD,0.132822,
+OE2,Latencia CPU (ms/imagen),"YOLOv8 (media, n=3 semillas)",13.654246,13.177662,14.13083,t de Student entre semillas,desviación estándar,0.191851,,,
+OE2,Latencia CPU (ms/imagen),"YOLO11 (media, n=3 semillas)",15.9077,13.124412,18.690987,t de Student entre semillas,desviación estándar,1.120424,,,
+OE2,Latencia CPU (ms/imagen),"YOLO26 (media, n=2 semillas)",16.434843,15.050581,17.819104,t de Student entre semillas,desviación estándar,0.15407,,,
+OE2,Latencia CPU (ms/imagen),Tres arquitecturas,,,,,omega2 (eta2=0.818),0.718992,ANOVA F(2; 5)=11.23,0.014136,Shapiro p=0.285; Levene p=0.065; Kruskal-Wallis p=0.077
+OE2,Latencia CPU (ms/imagen),Tres arquitecturas,,,,,,,Permutación exacta (560 asignaciones),0.028571,No supone normalidad ni varianzas iguales
+OE2,Latencia CPU (ms/imagen),YOLOv8 - YOLO11,-2.253454,-4.172269,-0.334639,Tukey HSD entre semillas,d (diferencia / DE residual),-3.120151,Tukey HSD,0.027831,
+OE2,Latencia CPU (ms/imagen),YOLOv8 - YOLO26,-2.780597,-4.925897,-0.635297,Tukey HSD entre semillas,d (diferencia / DE residual),-3.850039,Tukey HSD,0.018972,
+OE2,Latencia CPU (ms/imagen),YOLO26 - YOLO11,0.527143,-1.618157,2.672444,Tukey HSD entre semillas,d (diferencia / DE residual),0.729887,Tukey HSD,0.719487,
+OE2,Parámetros (millones),YOLOv8,1.442131,,,valor fijo,,,,,
+OE2,Tamaño del archivo (MiB),YOLOv8,2.829577,,,valor fijo,,,,,
+OE2,Parámetros (millones),YOLO11,1.534947,,,valor fijo,,,,,
+OE2,Tamaño del archivo (MiB),YOLO11,3.042198,,,valor fijo,,,,,
+OE2,Parámetros (millones),YOLO26,1.534947,,,valor fijo,,,,,
+OE2,Tamaño del archivo (MiB),YOLO26,3.041872,,,valor fijo,,,,,
+OE3,Recall de tizón tardío,YOLOv8 semilla 0 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLOv8 semilla 1 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLOv8 semilla 2 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLO11 semilla 0 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLO11 semilla 1 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLO11 semilla 2 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLO26 semilla 0 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Recall de tizón tardío,YOLO26 semilla 1 (150/150),1.0,0.975707,1.0,Clopper-Pearson exacto,"diferencia con el criterio 0,85",0.15,"Binomial exacta, H1: recall > 0,85",0.0,
+OE3,Primera época con exactitud de validación máxima,"YOLOv8 (media, n=3 semillas)",2.666667,1.232449,4.100884,t de Student entre semillas,desviación estándar,0.57735,,,
+OE3,Primera época con exactitud de validación máxima,"YOLO11 (media, n=3 semillas)",12.0,5.427589,18.572411,t de Student entre semillas,desviación estándar,2.645751,,,
+OE3,Primera época con exactitud de validación máxima,"YOLO26 (media, n=2 semillas)",7.5,-24.265512,39.265512,t de Student entre semillas,desviación estándar,3.535534,,,
